@@ -1,0 +1,57 @@
+# API Keys and sensitive data
+*.env
+.env
+config.py
+*api_key*.txt
+*api_key*.json
+# Allow setup_api_key.py (safe utility script)
+!setup_api_key.py
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large data files
+*.xlsx
+*.xls
+*.csv
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.pdf
+
+# Google Colab specific
+.colab/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Output directories
+Salida*/
+salida*/
+output*/
+resultados*/
